@@ -1,0 +1,54 @@
+:root {
+  --wl-bg: #0b0c0f;
+  --wl-surface: #12141a;
+  --wl-text: #eef0f4;
+  --wl-muted: #aab0bf;
+
+  --wl-accent: #7c5cff;
+
+  --wl-radius: 14px;
+  --wl-notch-size: 10px;
+
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: var(--wl-bg);
+  color: var(--wl-text);
+}
+
+a { color: var(--wl-text); text-decoration-color: rgba(255,255,255,0.25); }
+a:hover { text-decoration-color: rgba(255,255,255,0.6); }
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 18px 80px;
+}
+
+.card {
+  background: var(--wl-surface);
+  border-radius: var(--wl-radius);
+  padding: 18px;
+  border: 1px solid rgba(255,255,255,0.08);
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--wl-notch-size)) 0,
+    100% var(--wl-notch-size),
+    100% 100%,
+    0 100%
+  );
+}
+
+.hr {
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+  margin: 18px 0;
+}
+
+.small { color: var(--wl-muted); font-size: 0.95rem; }

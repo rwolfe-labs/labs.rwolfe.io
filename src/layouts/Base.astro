@@ -1,0 +1,37 @@
+---
+import "../styles/global.css";
+const { title = "Wolfe Labs", description = "Calm, ethical software made by Wolfe Labs." } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <div class="small">Wolfe Labs</div>
+        <h1 style="margin: 8px 0 6px; font-size: 2rem;">{title}</h1>
+        <div class="small">{description}</div>
+        <div class="hr"></div>
+        <nav style="display:flex; gap:14px; flex-wrap:wrap;">
+          <a href="/">Home</a>
+          <a href="/products">Products</a>
+          <a href="/principles">Principles</a>
+          <a href="/support">Support</a>
+        </nav>
+        <div class="hr"></div>
+      </header>
+
+      <slot />
+
+      <footer style="margin-top: 44px;" class="small">
+        &copy; {new Date().getFullYear()} Wolfe Labs &bull; <a href="/principles">Life-protect first</a> &bull; <a href="/support">Support</a>
+      </footer>
+    </main>
+  </body>
+</html>
